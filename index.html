@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="30대 직장인의 번아웃과 불안소비를 다룬 데이터 기반 웹 프레젠테이션" />
+  <title>30대 직장인 번아웃과 불안소비</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="deck-shell">
+    <header class="topbar" aria-label="프레젠테이션 도구">
+      <div class="brand"><span class="brand-dot"></span><span>WORK / MONEY / MIND</span></div>
+      <div class="top-actions">
+        <button class="text-button" id="overviewBtn" type="button" aria-label="전체 슬라이드 보기">전체보기</button>
+        <button class="text-button" id="notesBtn" type="button" aria-label="발표자 노트 열기">발표노트</button>
+      </div>
+    </header>
+
+    <main class="stage" id="stage" aria-live="polite">
+      <section class="slide slide-cover is-active" data-title="표지" aria-label="슬라이드 1">
+        <div class="cover-grid"></div>
+        <div class="cover-orbit orbit-one"></div>
+        <div class="cover-orbit orbit-two"></div>
+        <div class="slide-index">01 — ISSUE BRIEF</div>
+        <div class="cover-copy">
+          <p class="eyebrow coral">30대 직장인의 감정과 지갑</p>
+          <h1>번아웃은<br /><span>왜 소비로 번지는가</span></h1>
+          <p class="lead">만성적인 업무 스트레스, 통제감 상실, 짧은 보상소비가 만드는 순환 구조</p>
+        </div>
+        <div class="cover-meta">
+          <span>Research-based web deck</span>
+          <span>2026.08.16</span>
+        </div>
+        <aside class="speaker-note">도입 질문: “힘든 날일수록 배달, 쇼핑, 구독 결제가 늘어난 경험이 있습니까?” 이 발표는 소비를 비난하지 않고 소비가 맡고 있는 감정 조절 기능을 살펴봅니다.</aside>
+      </section>
+
+      <section class="slide" data-title="핵심 결론" aria-label="슬라이드 2">
+        <div class="slide-index">02 — EXECUTIVE SUMMARY</div>
+        <div class="split-title">
+          <div>
+            <p class="eyebrow">핵심 결론</p>
+            <h2>소비는 문제가 아니라<br /><span class="highlight">신호</span>일 수 있다</h2>
+          </div>
+          <p class="side-copy">번아웃과 불안소비의 연결을 이해하려면 개인의 의지보다 업무 구조, 통제감, 재무 압박을 함께 봐야 한다.</p>
+        </div>
+        <div class="cards three">
+          <article class="card numbered">
+            <span class="num">01</span>
+            <h3>번아웃의 출발</h3>
+            <p>관리되지 않은 만성적 직장 스트레스가 에너지 고갈·냉소·효능감 저하로 나타난다.</p>
+          </article>
+          <article class="card numbered accent-card">
+            <span class="num">02</span>
+            <h3>소비의 역할</h3>
+            <p>구매 선택은 일시적으로 통제감을 회복하고 부정적 감정을 낮출 수 있다.</p>
+          </article>
+          <article class="card numbered">
+            <span class="num">03</span>
+            <h3>해결의 방향</h3>
+            <p>소비 억제만으로는 부족하다. 회복·업무 자율성·결제 마찰을 동시에 설계해야 한다.</p>
+          </article>
+        </div>
+        <p class="evidence-line">Fact + Inference · WHO ICD-11, Rick et al. (2014), Mandel et al. (2017)</p>
+        <aside class="speaker-note">핵심 프레임은 “절약 실패”가 아니라 “회복 시스템의 부재”입니다. 다만 현재 한국 30대 표본으로 번아웃과 소비를 직접 연결한 국가통계는 확인되지 않았습니다.</aside>
+      </section>
+
+      <section class="slide" data-title="압력의 배경" aria-label="슬라이드 3">
+        <div class="slide-index">03 — CONTEXT</div>
+        <div class="slide-heading">
+          <p class="eyebrow">30대가 놓인 압력의 배경</p>
+          <h2>시간은 부족하고,<br />재무 여유는 얇다</h2>
+        </div>
+        <div class="metric-grid">
+          <article class="metric hero-metric">
+            <div class="metric-label">한국 연간 노동시간</div>
+            <div class="metric-value">1,865<span>시간</span></div>
+            <div class="bar-compare" aria-label="한국과 OECD 연간 노동시간 비교">
+              <div class="bar-row"><span>한국</span><i style="--w:100%"></i><b>1,865</b></div>
+              <div class="bar-row muted"><span>OECD</span><i style="--w:93.4%"></i><b>1,741</b></div>
+            </div>
+            <p class="caption">2024년 · 한국이 OECD 평균보다 124시간 많음</p>
+          </article>
+          <article class="metric coral-panel">
+            <div class="metric-label">39세 이하 가구 자산 증감</div>
+            <div class="metric-value">−0.3<span>%</span></div>
+            <p>전체 가구 자산은 같은 기간 4.9% 증가</p>
+          </article>
+          <article class="metric dark-panel">
+            <div class="metric-label">39세 이하 자산 대비 부채</div>
+            <div class="metric-value">30.3<span>%</span></div>
+            <p>연령대 가운데 가장 높은 수준</p>
+          </article>
+        </div>
+        <div class="scope-note"><strong>해석 범위</strong> 노동시간은 전체 취업자, 재무지표는 가구주 39세 이하 가구 기준이다. 이 수치만으로 30대 개인의 번아웃이나 소비를 설명할 수는 없다.</div>
+        <aside class="speaker-note">숫자는 번아웃의 직접 원인이 아니라 구조적 배경입니다. 서로 다른 모집단의 지표를 하나의 인과 차트로 합치지 않았다는 점을 강조하세요.</aside>
+      </section>
+
+      <section class="slide" data-title="번아웃의 정의" aria-label="슬라이드 4">
+        <div class="slide-index">04 — DEFINITION</div>
+        <div class="definition-layout">
+          <div class="definition-core">
+            <p class="eyebrow">WHO ICD-11</p>
+            <h2>번아웃은<br />질병명이 아니다</h2>
+            <p class="large-copy">성공적으로 관리되지 않은 만성적 직장 스트레스에서 비롯되는 <span class="underline">직업 관련 현상</span>이다.</p>
+          </div>
+          <div class="dimension-stack">
+            <article><span>01</span><div><h3>에너지 고갈</h3><p>쉬어도 회복되지 않는 소진감</p></div></article>
+            <article><span>02</span><div><h3>거리감과 냉소</h3><p>일과 조직에서 심리적으로 멀어짐</p></div></article>
+            <article><span>03</span><div><h3>직업 효능감 저하</h3><p>내가 잘하고 있다는 감각의 약화</p></div></article>
+          </div>
+        </div>
+        <div class="footer-source">Source · World Health Organization, ICD-11</div>
+        <aside class="speaker-note">일상 피로 전체를 번아웃이라고 부르지 않습니다. 발표에서는 직장 맥락으로 범위를 제한해 개념을 정확히 사용합니다.</aside>
+      </section>
+
+      <section class="slide" data-title="불안소비의 정의" aria-label="슬라이드 5">
+        <div class="slide-index">05 — WORKING DEFINITION</div>
+        <div class="slide-heading wide">
+          <p class="eyebrow">이 발표에서의 조작적 정의</p>
+          <h2>불안소비 = 감정을 다루기 위한<br /><span class="highlight">반복적 소비 선택</span></h2>
+        </div>
+        <div class="matrix">
+          <div class="matrix-head">구분</div><div class="matrix-head">건강한 보상</div><div class="matrix-head coral-text">경고 신호</div>
+          <div class="matrix-label">의도</div><div>미리 정한 예산 안의 휴식</div><div>감정 회피가 구매의 주목적</div>
+          <div class="matrix-label">반복</div><div>가끔, 선택적으로 발생</div><div>스트레스 직후 자동적으로 반복</div>
+          <div class="matrix-label">결과</div><div>만족과 회복이 비교적 지속</div><div>후회·숨김·재무 압박이 누적</div>
+          <div class="matrix-label">통제</div><div>중단하거나 미룰 수 있음</div><div>예산을 넘겨도 멈추기 어려움</div>
+        </div>
+        <p class="scope-pill">주의 · ‘불안소비’는 공식 의학 진단명이 아니라 발표를 위한 분석 용어다.</p>
+        <aside class="speaker-note">소비 자체를 병리화하지 않는 기준입니다. 금액보다 반복성, 감정 회피, 통제 가능성, 결과를 봅니다.</aside>
+      </section>
+
+      <section class="slide" data-title="작동 메커니즘" aria-label="슬라이드 6">
+        <div class="slide-index">06 — MECHANISM</div>
+        <div class="slide-heading wide">
+          <p class="eyebrow">가설적 순환 구조</p>
+          <h2>구매는 잠깐의 통제감을 주지만<br />문제의 원인을 없애지는 않는다</h2>
+        </div>
+        <div class="loop" aria-label="번아웃과 불안소비 순환 구조">
+          <article><span>1</span><h3>업무 압력</h3><p>과부하·모호한 기대</p></article>
+          <div class="arrow">→</div>
+          <article><span>2</span><h3>통제감 저하</h3><p>무력감·자기격차</p></article>
+          <div class="arrow">→</div>
+          <article class="loop-focus"><span>3</span><h3>보상소비</h3><p>선택·즉시 보상</p></article>
+          <div class="arrow">→</div>
+          <article><span>4</span><h3>단기 완화</h3><p>기분·통제감 회복</p></article>
+          <div class="loop-return">재무 압박·후회가 다시 업무 스트레스와 결합</div>
+        </div>
+        <div class="evidence-box"><span>연구 근거</span><p>세 번의 실험에서 구매 선택은 통제감 회복을 통해 잔여 슬픔을 줄였다. 보상소비 연구는 자기 불일치를 다루는 여러 소비 전략을 제시한다.</p></div>
+        <aside class="speaker-note">이 슬라이드는 검증된 조각들을 연결한 추론 모델입니다. 한국 30대 전체에 적용되는 확정 인과관계로 표현하지 마세요.</aside>
+      </section>
+
+      <section class="slide" data-title="연구가 말하는 것" aria-label="슬라이드 7">
+        <div class="slide-index">07 — EVIDENCE</div>
+        <div class="slide-heading">
+          <p class="eyebrow">연구가 말하는 것과 말하지 않는 것</p>
+          <h2>단기 효과는 확인,<br />장기 해법은 미확인</h2>
+        </div>
+        <div class="evidence-columns">
+          <article class="evidence-card yes">
+            <div class="stamp">SUPPORTED</div>
+            <h3>말할 수 있는 것</h3>
+            <ul>
+              <li>구매 선택은 일부 부정적 감정을 단기적으로 낮출 수 있다.</li>
+              <li>통제감 회복이 그 효과를 설명하는 한 메커니즘이다.</li>
+              <li>소비는 자기 불일치를 조절하는 심리적 기능을 가질 수 있다.</li>
+            </ul>
+          </article>
+          <article class="evidence-card no">
+            <div class="stamp">NOT PROVEN</div>
+            <h3>말할 수 없는 것</h3>
+            <ul>
+              <li>번아웃이 30대의 과소비를 직접 유발한다.</li>
+              <li>모든 쇼핑이 스트레스를 줄인다.</li>
+              <li>소비만으로 직장 스트레스의 원인을 해결할 수 있다.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="evidence-line">근거 수준 · 실험연구 및 문헌통합은 Strong / 한국 30대 직접 인과는 Unverified</p>
+        <aside class="speaker-note">이 장이 발표의 신뢰도를 지켜줍니다. 화제성보다 증거 범위를 우선하는 슬라이드입니다.</aside>
+      </section>
+
+      <section class="slide" data-title="소비 신호" aria-label="슬라이드 8">
+        <div class="slide-index">08 — SIGNALS</div>
+        <div class="slide-heading wide">
+          <p class="eyebrow">스스로 점검할 신호</p>
+          <h2>무엇을 샀는가보다<br /><span class="highlight">언제·왜 샀는가</span>가 중요하다</h2>
+        </div>
+        <div class="signal-list">
+          <article><span class="signal-time">23:48</span><h3>퇴근 직후·심야 결제</h3><p>피로가 가장 높은 시간에 판단을 외주화한다.</p></article>
+          <article><span class="signal-time">+1</span><h3>구독의 자동 누적</h3><p>작은 결제가 회복 욕구를 반복적으로 대신한다.</p></article>
+          <article><span class="signal-time">NOW</span><h3>한정판·FOMO 반응</h3><p>놓칠 수 있다는 불안이 숙고 시간을 줄인다.</p></article>
+          <article><span class="signal-time">ME</span><h3>자기계발 구매</h3><p>실행보다 ‘나아진 나’를 먼저 결제한다.</p></article>
+        </div>
+        <div class="scope-note"><strong>가설적 패턴</strong> 위 항목은 진단 기준이나 국내 30대 유병률 통계가 아니다. 개인별 소비 기록을 관찰하기 위한 질문이다.</div>
+        <aside class="speaker-note">청중에게 지난 한 달의 결제 시점과 직전 감정을 떠올려 보게 하세요. 범주보다 트리거가 더 유용합니다.</aside>
+      </section>
+
+      <section class="slide" data-title="개인 해결책" aria-label="슬라이드 9">
+        <div class="slide-index">09 — PERSONAL DESIGN</div>
+        <div class="slide-heading">
+          <p class="eyebrow">개인의 실행 전략</p>
+          <h2>의지 대신<br />마찰을 설계한다</h2>
+        </div>
+        <div class="steps">
+          <article><div class="step-no">01</div><div><h3>감정에 이름 붙이기</h3><p>결제 전 ‘피로·분노·불안·외로움’ 중 하나를 기록한다.</p></div></article>
+          <article><div class="step-no">02</div><div><h3>24시간 보류</h3><p>필수품이 아닌 구매는 장바구니에서 하루를 기다린다.</p></div></article>
+          <article><div class="step-no">03</div><div><h3>회복 예산 분리</h3><p>즐거움을 금지하지 않고 월 예산 안에서 계획한다.</p></div></article>
+          <article><div class="step-no">04</div><div><h3>대체 회복 목록</h3><p>수면·산책·대화·운동 등 비용이 낮은 회복 수단을 준비한다.</p></div></article>
+        </div>
+        <div class="quote-block">“소비를 없애는 것”이 아니라 <span>회복의 선택지를 늘리는 것</span></div>
+        <aside class="speaker-note">재무 문제가 심하거나 구매 통제가 어렵다면 전문가 상담을 권할 수 있습니다. 이 발표는 의료·재무 진단을 대체하지 않습니다.</aside>
+      </section>
+
+      <section class="slide" data-title="조직 해결책" aria-label="슬라이드 10">
+        <div class="slide-index">10 — ORGANIZATION DESIGN</div>
+        <div class="slide-heading wide">
+          <p class="eyebrow">조직의 실행 전략</p>
+          <h2>복지 쿠폰보다 먼저<br />일의 구조를 고쳐야 한다</h2>
+        </div>
+        <div class="org-grid">
+          <article><div class="org-icon">A</div><h3>Autonomy</h3><p>업무 우선순위와 일정에 대한 실질적 재량</p><span>통제감 회복</span></article>
+          <article><div class="org-icon">L</div><h3>Load</h3><p>과업량·야간 연락·회의 시간을 측정하고 조정</p><span>만성 스트레스 완화</span></article>
+          <article><div class="org-icon">R</div><h3>Recovery</h3><p>휴가 사용, 집중 시간, 회복 가능한 업무 리듬</p><span>에너지 고갈 예방</span></article>
+          <article><div class="org-icon">S</div><h3>Support</h3><p>심리상담·재무교육과 비밀이 보장되는 지원</p><span>조기 개입</span></article>
+        </div>
+        <p class="evidence-line">우선순위 · 업무 원인 개선 → 회복 자원 → 개인 지원</p>
+        <aside class="speaker-note">직원에게 명상 앱이나 할인 쿠폰만 제공하고 과부하를 유지하면 원인을 개인에게 돌리는 결과가 됩니다.</aside>
+      </section>
+
+      <section class="slide" data-title="30일 실험" aria-label="슬라이드 11">
+        <div class="slide-index">11 — 30 DAY EXPERIMENT</div>
+        <div class="slide-heading">
+          <p class="eyebrow">실행 계획</p>
+          <h2>30일 안에<br />패턴을 보이게 만든다</h2>
+        </div>
+        <div class="timeline">
+          <article><span>WEEK 1</span><h3>관찰</h3><p>결제 시간, 금액, 직전 감정만 기록</p></article>
+          <article><span>WEEK 2</span><h3>마찰</h3><p>24시간 보류와 저장 카드 삭제</p></article>
+          <article><span>WEEK 3</span><h3>대체</h3><p>소비 외 회복 행동 3개 실험</p></article>
+          <article><span>WEEK 4</span><h3>조정</h3><p>트리거별 규칙과 회복 예산 확정</p></article>
+        </div>
+        <div class="success-grid">
+          <div><span>측정 1</span><strong>충동 결제 횟수</strong></div>
+          <div><span>측정 2</span><strong>구매 후 후회 점수</strong></div>
+          <div><span>측정 3</span><strong>주간 회복감</strong></div>
+        </div>
+        <p class="scope-pill">완료 기준 · 지출액 감소보다 “트리거를 알고 선택할 수 있는가”를 평가한다.</p>
+        <aside class="speaker-note">지출이 줄어도 스트레스가 더 커지면 성공이 아닙니다. 통제감과 회복감이 함께 개선되어야 합니다.</aside>
+      </section>
+
+      <section class="slide" data-title="결론" aria-label="슬라이드 12">
+        <div class="slide-index">12 — CONCLUSION</div>
+        <div class="closing">
+          <p class="eyebrow coral">FINAL MESSAGE</p>
+          <h2>지갑을 닫기 전에<br /><span>회복의 통로</span>를 열어라</h2>
+          <div class="closing-rule"></div>
+          <p>30대의 불안소비를 줄이는 가장 현실적인 출발은 소비를 비난하는 것이 아니라, 업무 압력과 감정 트리거를 보이게 만들고 다른 회복 선택지를 설계하는 것이다.</p>
+        </div>
+        <div class="takeaway-row">
+          <span>문제 정의</span><b>만성 스트레스 + 통제감 저하</b>
+          <span>개입 지점</span><b>업무 구조 + 결제 마찰 + 회복 자원</b>
+        </div>
+        <aside class="speaker-note">마지막 문장을 천천히 읽고, 청중에게 자신 또는 조직에서 바꿀 한 가지를 정하게 하세요.</aside>
+      </section>
+
+      <section class="slide source-slide" data-title="출처" aria-label="슬라이드 13">
+        <div class="slide-index">13 — SOURCES & LIMITS</div>
+        <div class="slide-heading wide">
+          <p class="eyebrow">출처와 검증 범위</p>
+          <h2>근거는 강하게,<br />해석은 넘치지 않게</h2>
+        </div>
+        <div class="sources">
+          <a href="https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon" target="_blank" rel="noreferrer"><span>S1</span><div><b>WHO</b><p>Burn-out an occupational phenomenon · ICD-11</p></div></a>
+          <a href="https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.ELS.SAE&df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_HW%40DF_AVG_ANN_HRS_WKD&pd=2024%2C2024" target="_blank" rel="noreferrer"><span>S2</span><div><b>OECD Data Explorer</b><p>Average annual hours actually worked · 2024</p></div></a>
+          <a href="https://mods.go.kr/board.es?act=view&bid=215&list_no=439535&mid=a10301040100" target="_blank" rel="noreferrer"><span>S3</span><div><b>국가데이터처·한국은행·금융감독원</b><p>2025년 가계금융복지조사 · 2025.12.04</p></div></a>
+          <a href="https://www.dailian.co.kr/news/view/1582149" target="_blank" rel="noreferrer"><span>S4</span><div><b>데일리안</b><p>가계금융복지조사 연령별 부채 재검증 보도</p></div></a>
+          <a href="https://doi.org/10.1016/j.jcps.2013.12.004" target="_blank" rel="noreferrer"><span>S5</span><div><b>Rick, Pereira & Burson</b><p>The benefits of retail therapy · 2014</p></div></a>
+          <a href="https://doi.org/10.1016/j.jcps.2016.05.003" target="_blank" rel="noreferrer"><span>S6</span><div><b>Mandel et al.</b><p>Compensatory Consumer Behavior Model · 2017</p></div></a>
+        </div>
+        <div class="limitations"><strong>한계</strong><span>국가통계는 번아웃과 소비를 직접 연결하지 않는다.</span><span>소비 연구는 한국 30대 대표 표본이 아니다.</span><span>재무지표는 개인이 아닌 가구주 39세 이하 가구 기준이다.</span></div>
+        <aside class="speaker-note">최종 확인일은 2026년 8월 16일입니다. 향후 실제 설문이나 카드 소비 데이터를 확보하면 인과와 세대 특수성을 더 정밀하게 검증할 수 있습니다.</aside>
+      </section>
+    </main>
+
+    <footer class="controls" aria-label="슬라이드 이동">
+      <button class="nav-button" id="prevBtn" type="button" aria-label="이전 슬라이드">←</button>
+      <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+      <div class="counter"><span id="currentSlide">01</span><i>/</i><span id="totalSlides">13</span></div>
+      <button class="nav-button" id="nextBtn" type="button" aria-label="다음 슬라이드">→</button>
+    </footer>
+  </div>
+
+  <div class="overview" id="overview" aria-hidden="true">
+    <div class="overview-head"><h2>전체 슬라이드</h2><button id="closeOverview" type="button">닫기 ×</button></div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
